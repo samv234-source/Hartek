@@ -26,7 +26,6 @@ FEATURES
 - Reject/return with mandatory remarks; returned/rejected CNFs can be resubmitted.
 - SCM closure requires remarks.
 - Dashboard stage ageing; 48-hour threshold is flagged.
-- Project master protected by demo password HARTEK.
 - JSON export; browser localStorage persistence.
 
 IMPORTANT PROTOTYPE LIMITATIONS
